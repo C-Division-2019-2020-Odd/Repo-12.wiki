@@ -6,6 +6,6 @@ Welcome to the Repo-12 wiki!
 | text 1 | text 2 |
 | | |
 
-[google](https://www.google.com/search?q=google&rlz=1C1CHBF_enIN837IN837&oq=google&aqs=chrome.0.69i59j0l2j69i60l3.11056j0j7&sourceid=chrome&ie=UTF-8)
-
 [BOTTLE CAPPING](https://www.youtube.com/watch?v=hv8oYzpFfac)
+
+![Images](https://www.google.com/search?q=bottle+capping+machine&rlz=1C1CHBF_enIN837IN837&tbm=isch&source=lnms&sa=X&ved=0ahUKEwiq8Ojv3ZjkAhX973MBHUzJArkQ_AUICigB&biw=1536&bih=722&dpr=1.25)
