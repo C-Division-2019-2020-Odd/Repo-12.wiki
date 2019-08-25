@@ -2,6 +2,7 @@ Welcome to the Repo-12 wiki!
 # Bottle Capping #
 ## Introduction ##
 ## types of bottle capping machines ##
+[link](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
 One of the biggest advantages of bottle capping equipment - automatic, semi-automatic or even manual capping machines - is consistency in the capping process.  Why is consistent capping important?  Imagine buying a twelve pack of bottled water from the local grocery store.  Now assume three of the caps were so loose that by the time you got home you had water all over your car, driveway and kitchen floor.  Then when you try to open a few of the others you find you require a vice and pliers.  The most likely outcome?  You purchase a different brand of bottled water the next time you visit the grocery store.  So while many people may not ponder consistency in capping machines while running production, it can have an effect on repeat business.
 
 
