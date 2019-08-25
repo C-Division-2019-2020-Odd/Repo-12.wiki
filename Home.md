@@ -70,10 +70,10 @@ Manual Capping Machines
 
 Handheld bottle capping equipment can also be used to increase the consistency of the capping process. Operators of a handheld capper will place the cap on the bottle, then place the capper over the cap. Normally a trigger or simple pressure will activate the bottle capper and tighten down the cap to create a reliable seal.  The main advantage of the handheld capping machines is the consistency offered in the capping process.  Speed may or may not be increased based on the ability and the number of laborers used in the capping process. However, as noted in the hypothetical above, achieving consistency in the capping process can lead to repeat sales and increased product reputation.
 
-| Sl no | Components to be used| Mechanism/Working principle involved |
-|--|---------|-----------|
-|--|---------|-----------|
-|--|---------|-----------|
+| Sl no | Components to be used| Mechanism/Working principle involved | Links |
+|--|---------|-----------|-----|
+|--|---------|-----------|-----|
+|--|---------|-----------|-----|
 
 [BOTTLE CAPPING VIDEO](https://www.youtube.com/watch?v=hv8oYzpFfac)
 
