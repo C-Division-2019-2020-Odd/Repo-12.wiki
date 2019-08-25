@@ -354,7 +354,7 @@ Different machine options:
 * [(17)http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
 * [(13)https://www.youtube.com/watch?v=xaCPP0zj8jg](https://www.youtube.com/watch?v=xaCPP0zj8jg)
 * [(11)https://www.youtube.com/watch?v=PLYosK87D8E](https://www.youtube.com/watch?v=PLYosK87D8E)
-![https://en.wikipedia.org/wiki/Programmable_logic_controller]* * * ((10)https://en.wikipedia.org/wiki/Programmable_logic_controller)
+* [(10)https://en.wikipedia.org/wiki/Programmable_logic_controller](https://en.wikipedia.org/wiki/Programmable_logic_controller)
 * [(9)https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)
 * [(7)https://www.youtube.com/watch?v=AzCgEb_xHNA](https://www.youtube.com/watch?v=AzCgEb_xHNA)
 * [(4)https://www.youtube.com/watch?v=0qy7PR8xrPQ](https://www.youtube.com/watch?v=0qy7PR8xrPQ)
