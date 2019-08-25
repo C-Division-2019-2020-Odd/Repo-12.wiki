@@ -6,7 +6,7 @@
 [UNNATI MADAM](https://github.com/unnatikoppikar)
 
 ### MEMBERS
-| SL.NO | NAME | CONTACT |
+| SL.NO | NAME | CONTACT |[(1)](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjPzbLeo57kAhXl_XMBHQYjBvQQMwhGKAMwAw&url=https%3A%2F%2Fwww.sanfoundry.com%2Fplc-program-perform-bottles-capping-rotating-mechanism%2F&psig=AOvVaw0uDCnyOA53DcU7BLgzfEBd&ust=1566831343685733&ictx=3&uact=3)
 |--| --|--|
 |1| [ABHISHEK](https://github.com/abhishekarakeri) | 9482817295 |
 |2| [VISHAL](https://github.com/Vishal-01) | 9483476430 |
@@ -33,14 +33,13 @@
 
 1.[MANUAL BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg) (2)
 
+
+
+
 ![MANUAL BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg)
 
 
-
-
-
-
-2.[SEMI AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg)  (3)
+![ OLDEN BOTTLR CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg)
 
 
 
@@ -50,11 +49,51 @@
 
 
 
-![SEMI AUTOMATED BOTTLE CAPPING MACHINE (3)](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg)
+
+
+[OLDEN BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg)(3)
 
 
 
-3.[FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/ACM.jpg) (4)
+
+
+
+
+[VEDIO OF WORKING OF MANUAL BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=0qy7PR8xrPQ)(4)
+
+
+
+
+
+2.[SEMI AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg)  (5)
+
+
+
+
+
+
+
+
+![SEMI AUTOMATED BOTTLE CAPPING MACHINE (6)](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg)
+
+
+
+
+
+
+
+
+
+[ VEDIO WORKING OF SEMI AUTOMATIC BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=AzCgEb_xHNA)(7)
+
+
+
+
+
+
+
+
+3.[FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/ACM.jpg) (8)
 
 
 
@@ -69,13 +108,19 @@
 
 
 
+[VEDIO OF FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=JdXzMI1PXcs)(9)
+
+
+
+
+
  
 
 
 
-##### " EXISTING SOLUTION FOR AUTOMATIC BOTTLE CAPPING IS BY USING PLC PROGRMMED BOTTLE CAPPING MACHINE"
+##### " ONE OF THE EXISTING SOLUTION FOR AUTOMATIC BOTTLE CAPPING IS BY USING [PLC](https://en.wikipedia.org/wiki/Programmable_logic_controller)(10)  PROGRMMED BOTTLE CAPPING MACHINE"
 
-
+[PLC LANGUAGE TUTORIAL](https://www.youtube.com/watch?v=PLYosK87D8E)(11)
 
 ###### PLC Program to Perform Bottle’s Capping with Rotating Mechanism (5![PLC PROGRAMMED BOTTLE CAPPING MACHINE]
 
@@ -85,7 +130,7 @@ This is a PLC Program to Perform Bottle’s Capping with Rotating Mechanism.
 Water bottles are moved on a conveyor for capping. Screw caps are screwed to close the opening end of the bottle using rotating mechanism. Implement this process in PLC using Ladder Diagram programming language.
 
 
-##### Problem Diagram
+##### Problem Diagram(12)
 ![PLC PROGRAMMED  AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/plc-program-perform-bottles-capping-rotating-mechanism-01%402x.png)
 
 
@@ -110,6 +155,8 @@ Water bottles are moved on a conveyor for capping. Screw caps are screwed to clo
 
 
 
+
+[VEDIO OF PLC PROGRAMMED FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=xaCPP0zj8jg)(13)
 ##### PROBLEM SOLUTION
 
 
@@ -149,7 +196,13 @@ List of Inputs and Outputs
  * LIM	= Limit output to perform capping                (Compare)
 
 
-##### Ladder diagram to automate screw cap process
+#####[Ladder diagram to automate screw cap process](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-02@2x.png) (14)
+
+
+
+
+
+
 ![LADDER DIAGRAM TO AUTOMATE SCREW CAP PROCESS](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/plc-program-perform-bottles-capping-rotating-mechanism-02%402x.png)
 
 
@@ -181,11 +234,33 @@ Inputs	                Output	     Physical Elements
 
 
 
-### SOME OF THE PATENTED MACHINES(6):
+### SOME OF THE PATENTED MACHINES:
 
-* #### Rotary Filler / Capper Machine
+* #### [ROTARY FILLING / CAPPING MACHINE](http://www.huntersbarpackaging.com/rotary-filler.aspx)(15)
       
    ##### Features
+
+
+![rotary filler capping machine](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/rotary-filler.jpg)
+
+**ROTARY FILLER/ CAPPING MACHINE**(16)
+
+![zoom view of roary  filler / capper machine](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/rotary-filler-zoom.jpg)
+
+[ZOOMED VIEW OF ROTARY FILLER / CAPPING MACHINE](http://www.huntersbarpackaging.com/images/products/rotary-filler-zoom.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
 *  PLC controlled machine with electronically variable speed control
 * Control panel in front of machine with display for error readings and fault analysis
 * Modem linked to PLC for remote access via Telephone line for technical analysis
@@ -212,9 +287,50 @@ Inputs	                Output	     Physical Elements
 * Automatic, three directional CIP system to speed up cleaning process, and improve hygiene. (International Patent Pending)
 * Full safety guarding, with safety switches on doors and panels to shut down machine if opened while running. (Optional)
 Different machine options:
- • Base handling machine for HDPE bottles with change parts
- • Base handling machine for PET bottles with change parts
- • Neck handling machine for PET bottles
+ *  Base handling machine for HDPE bottles with change parts
+ *  Base handling machine for PET bottles with change parts
+ *  Neck handling machine for PET bottles
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* #### [HENRY S BREWINGTON  BOTTLE CAPPING MACHINE](https://patents.google.com/patent/US771413A/en)(18)
+![ HENRY S BREWINGTON](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/US771413-drawings-page-1(1).png)(19)
+* [INVENTOR :HENRY S BREWINGTON](https://patents.google.com/?inventor=Henry+S+Brewington)(19)
+
+* Worldwide applications
+1903  US
+* Application US15980203A events 
+1903-06-02
+* Application filed by Nat Cork And Seal Company
+1903-06-02
+* Priority to US15980203A
+1904-10-04
+* Application granted
+1904-10-04
+* Publication of US771413A
+1921-10-04
+* Anticipated expiration
+2019-08-25
+* Application status is Expired - Lifetime
+   
+
+
+## BIBLIOGRAPHY:
+[(1),(13),(14)  https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
+[(2)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg)
 
 
 
