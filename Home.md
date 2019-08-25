@@ -2,6 +2,8 @@ Welcome to the Repo-12 wiki!
 # Bottle Capping #
 ## Introduction ##
 ## theory of operation ##
+[link](https://www.liquidpackagingsolution.com/news/capping-machine-theory-of-operation---spindle-capper)
+
 Capping machines can be manufactured in several different ways to handle the cap and bottle combination to be used on a packaging line.  Of course, almost any capping machine can be built to run production semi-automatically or automatically.  But different machines will also be built to handle different types of caps, from screw caps to snap on caps and ROPP caps.  The operation of each type of capping machine will differ as to the method used to tighten or seal the closures.
 
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
