@@ -6,7 +6,7 @@
 [UNNATI MADAM](https://github.com/unnatikoppikar)
 
 ### MEMBERS
-| SL.NO | NAME | CONTACT |[(1)](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjPzbLeo57kAhXl_XMBHQYjBvQQMwhGKAMwAw&url=https%3A%2F%2Fwww.sanfoundry.com%2Fplc-program-perform-bottles-capping-rotating-mechanism%2F&psig=AOvVaw0uDCnyOA53DcU7BLgzfEBd&ust=1566831343685733&ictx=3&uact=3)
+| SL.NO | NAME | CONTACT |
 |--| --|--|
 |1| [ABHISHEK](https://github.com/abhishekarakeri) | 9482817295 |
 |2| [VISHAL](https://github.com/Vishal-01) | 9483476430 |
