@@ -1,6 +1,8 @@
-Welcome to the Repo-12 wiki!
+
+
 # Bottle Capping #
-A variety of equipment is used in the brewing process. This portal defines examples of some of the most commonly used home and commercial brewing equipment. Note - to purchase brewing equipment or find an equipment supplier, please visit the supplier page.
+A Bottle Capper is a device used to seal bottle caps during the bottling process. The cap is placed on the bottle and both handles are pulled down. The capper grabs the top of the bottle and a metal head pressed down over the bottle cap bending the edges in place and sealing the cap on the bottle.
+
 ## theory of operation ##
 [link](https://www.liquidpackagingsolution.com/news/capping-machine-theory-of-operation---spindle-capper)
 
