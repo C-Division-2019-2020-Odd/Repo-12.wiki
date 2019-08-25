@@ -1,6 +1,6 @@
 Welcome to the Repo-12 wiki!
 # Bottle Capping #
-## Introduction ##
+A variety of equipment is used in the brewing process. This portal defines examples of some of the most commonly used home and commercial brewing equipment. Note - to purchase brewing equipment or find an equipment supplier, please visit the supplier page.
 ## theory of operation ##
 [link](https://www.liquidpackagingsolution.com/news/capping-machine-theory-of-operation---spindle-capper)
 
