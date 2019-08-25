@@ -50,6 +50,8 @@ Most spindle cappers will use three or four sets of spindle wheels to tighten do
 Changeover on the capping machine will normally consist of simple hand adjustments to the cap chute, the height and width of the spindle wheels and gripper belts and some adjustment to the elevator or bowl.  In some cases, where a wide variety of caps are being run on one machine, some tool based changes may be necessary, such as changing out a stabilizer or adding a second gripper belt.  
 
 The spindle capping machine will work with numerous types of screw caps as well.  From simple flat caps to sports caps to trigger sprayers and other unique screw type caps, this capping machine offers both versatility and efficiency for a wide range of industries.  
+
+![]((https://farm7.staticflickr.com/6208/6071090847_db28a25467_b.jpg))
 ## types of bottle capping machines ##
 [link](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
 One of the biggest advantages of bottle capping equipment - automatic, semi-automatic or even manual capping machines - is consistency in the capping process.  Why is consistent capping important?  Imagine buying a twelve pack of bottled water from the local grocery store.  Now assume three of the caps were so loose that by the time you got home you had water all over your car, driveway and kitchen floor.  Then when you try to open a few of the others you find you require a vice and pliers.  The most likely outcome?  You purchase a different brand of bottled water the next time you visit the grocery store.  So while many people may not ponder consistency in capping machines while running production, it can have an effect on repeat business.
@@ -80,4 +82,4 @@ Handheld bottle capping equipment can also be used to increase the consistency o
 
 [BOTTLE CAPPING VIDEO](https://www.youtube.com/watch?v=hv8oYzpFfac)
 
-![bc](https://farm7.staticflickr.com/6208/6071090847_db28a25467_b.jpg)
+![bc]
