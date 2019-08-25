@@ -5,6 +5,8 @@ A Bottle Capper is a device used to seal bottle caps during the bottling process
 
 Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic. Manual capping machines aid in the setting or holding of products. Operators are responsible for most controls and activities. Semi-automatic capping machines allow a single operator to perform routine activities quickly and accurately. These cappers help with both placement and packaging. Automatic capping machines perform activities without operator intervention. In fully-automatic applications, operator involvement is limited to the replenishment of packaging components.
 
+![](https://live.staticflickr.com/7275/7063977205_21cbfd8726_b.jpg)
+
 Types
 Rate and cap type are important specifications to consider when selecting capping machines. The rate is the number of pieces per minute that the capper produces. Cap types include:
 
