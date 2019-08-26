@@ -237,15 +237,15 @@ From proximity to capping machine, distance is 7 steps. Hence bit B3:0/6 of B3:0
 
 
 ##### RUNTIME TEST CASES
-Inputs	                Output	     Physical Elements
-* I:1/2 = 1	        B3:0/0 = 1   Set first bit of bit register
-* O:2/0 = 1	        O:2/1 = 1    Start cylinder motor
-* T4:0/DN = 1     	O:2/1 = 1    Stop cylinder motor after 2secs
-* T4:1/DN = 1	        O:2/1 = 1    Start cylinder motor again
-* T4:0/DN = 0	        BSL/EN = 1   Shift bit to left
-* O:2/0 = 1	        O:2/2 = 1    Start capping machine motor
-* T4:0.ACC = 2<Accum<16	O:2/3 = 1    Activate pneumatic supply to
-                                     push down cap ram for capping
+|Inputs	        |        Output	  |   Physical Elements|
+|--|--|--|
+|* I:1/2 = 1	|        B3:0/0 = 1  | Set first bit of bit register|
+|* O:2/0 = 1	 |       O:2/1 = 1   | Start cylinder motor|
+|* T4:0/DN = 1     |	O:2/1 = 1 |   Stop cylinder motor after 2secs|
+|* T4:1/DN = 1	   |     O:2/1 = 1 |   Start cylinder motor again|
+|* T4:0/DN = 0	  |      BSL/EN = 1 |  Shift bit to left|
+|* O:2/0 = 1	|        O:2/2 = 1  |  Start capping machine motor|
+|* T4:0.ACC = 2<Accum<16|O:2/3 = 1|Activate pneumatic supply topush down cap ram for capping|
 
 
 
@@ -372,4 +372,9 @@ Different machine options:
 
 |SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|
 |--|--|--|--|--|
-|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|
+|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|
+|2|DC MOTORS(3)|ELECTRIC| ELECTROMAGNETIC INDUCTION|https://en.wikipedia.org/wiki/Electromagnetic_induction|
+|3|ROBOT WHEELS |MECHANICAL|ROLLING MOTION|[https://en.wikipedia.org/wiki/Rolling](https://en.wikipedia.org/wiki/Rolling)
+|4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|
+|5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|
+|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|
