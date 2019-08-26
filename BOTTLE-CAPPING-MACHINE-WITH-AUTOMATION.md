@@ -8,10 +8,10 @@
 ### MEMBERS
 | SL.NO | NAME | CONTACT |
 |--| --|--|
-|1| [ABHISHEK](https://github.com/abhishekarakeri) | 9482817295 |
-|2| [VISHAL](https://github.com/Vishal-01) | 9483476430 |
+|1| [SIDDHANTH](https://github.com/01FE19BME062) | 7353870383|
+|2| [ABHISHEK](https://github.com/abhishekarakeri) | 9482817295 |
 |3| [PRATEEK](https://github.com/pratiknyaliwal)| 7022071968 |
-|4| [SIDDHANTH](https://github.com/01FE19BME062) | 7353870383|
+|4| [VISHAL](https://github.com/Vishal-01) | 9483476430 |
 
 ![AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/BM.jpg)
 
@@ -378,3 +378,5 @@ Different machine options:
 |4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|
 |5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|
 |6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|
+
+# COST REQUIRED FOR THIS PROJECT : ABOUT 4500 RUPEES
