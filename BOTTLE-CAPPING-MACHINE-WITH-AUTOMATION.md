@@ -360,3 +360,16 @@ Different machine options:
 * [(4)https://www.youtube.com/watch?v=0qy7PR8xrPQ](https://www.youtube.com/watch?v=0qy7PR8xrPQ)
 * [(12)https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png)
 * [(6)https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png)
+
+
+
+
+
+
+
+# MY PROJECT INSTUMENTS
+
+
+|SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|
+|--|--|--|--|--|
+|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|
