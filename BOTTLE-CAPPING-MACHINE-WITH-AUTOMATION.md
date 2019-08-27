@@ -211,7 +211,7 @@ List of Inputs and Outputs
  * LIM	= Limit output to perform capping                (Compare)
 
 
-#####[Ladder diagram to automate screw cap process](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-02@2x.png) (14)
+##### [Ladder diagram to automate screw cap process](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-02@2x.png) (14)
 
 
 
