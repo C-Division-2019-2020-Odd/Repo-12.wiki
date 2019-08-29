@@ -148,7 +148,7 @@ Water bottles are moved on a conveyor for capping. Screw caps are screwed to clo
 ##### Problem Diagram(12)
 ![PLC PROGRAMMED  AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/plc-program-perform-bottles-capping-rotating-mechanism-01%402x.png)
 
-
+This machine has a conveyor belt to place bottles which takes bottle to the rotater capping machine which is mechanical component of this machine.This machine has a mechanism to deliver cap to each bottle and cap it that is fully automatic. this has been programmed with PLC program and controlled by computer and digital devices and micro contollers which belong to electronic components.In at present it is one of the most efficient machine and used world wide. Nowadays marketing of industries such as pepsi and cococola are demanding for thes machines in huge size and in large quantity. This reduces human work and production increases.    
 
 
 
