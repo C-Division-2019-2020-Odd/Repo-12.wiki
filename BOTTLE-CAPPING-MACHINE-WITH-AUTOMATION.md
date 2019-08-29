@@ -274,7 +274,8 @@ This machine has a conveyor belt to place bottles which takes bottle to the rota
 * Anticipated expiration
 2019-08-25
 * Application status is Expired - Lifetime
-   
+   THIS WAS OLDEST MACHINE.
+THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HUMAN WORK. 
 
 
 ## BIBLIOGRAPHY:
