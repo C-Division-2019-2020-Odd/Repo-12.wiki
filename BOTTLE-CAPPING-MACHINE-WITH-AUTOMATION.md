@@ -70,7 +70,7 @@ A screw closure is a mechanical device which is screwed on and off of a "finish"
 
 
 
-1.[MANUAL BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg) (5)
+##### 1.MANUAL BOTTLE CAPPING MACHINE(5)
 
 
 
@@ -110,7 +110,7 @@ Handheld bottle capping equipment can also be used to increase the consistency o
 
 
 
-2.[SEMI AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg)  (8)
+##### 2. SEMI AUTOMATED BOTTLE CAPPING MACHINE  (8)
 
 Many semi-automatic bottle capping machines will be manufactured in a similar manner to the automatic cappers discussed above.  The main difference is the absence of an automatic cap delivery system.  Rather than using the cap elevator or cap sorting bowl, operators of the capping machines hand place caps on the bottles before sending cap and container through the packaging machine.  
 
@@ -155,7 +155,7 @@ Even though caps are hand-placed, semi-automatic capping machines will still off
 
 
 
-3.[FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/ACM.jpg) (10)
+##### 3. FULLY AUTOMATED BOTTLE CAPPING MACHINE (10)
 
 Automatic bottle capping equipment normally offers the most consistency in the capping process. Consistency with the automatic cappers is achieved with the use of an automatic cap delivery system and simple capper adjustments made prior to running production. Automatic capping machines use either a cap elevator or sorting bowl to not only deliver caps, but to also ensure that caps are correctly oriented for each bottle run through the machine.  Incorrectly oriented caps are rejected and returned to the sorting device for re-orientation.  Once the cap is placed on the bottle the capping machine - whether spindle, chuck, snap or a specialty capper - will seal the caps with virtually the same exact torque on each bottle.  Different adjustments will be made depending on the type of capping machine being used, but almost all necessary and routine adjustments will consist of turning knobs or pressing buttons.  With the cap delivery system and simple adjustments, automatic bottle capping equipment offers consistency as well as increased capping speed.
 
@@ -254,11 +254,11 @@ Moving from manual operations, through semi-automatic operations to fully automa
 
 ![rotary filler capping machine](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/rotary-filler.jpg)
 
-**ROTARY FILLER/ CAPPING MACHINE**(16)
+**ROTARY FILLER/ CAPPING MACHINE**
 
 ![zoom view of roary  filler / capper machine](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/rotary-filler-zoom.jpg)
 
-[ZOOMED VIEW OF ROTARY FILLER / CAPPING MACHINE](http://www.huntersbarpackaging.com/images/products/rotary-filler-zoom.jpg)(17)
+[ZOOMED VIEW OF ROTARY FILLER / CAPPING MACHINE](http://www.huntersbarpackaging.com/images/products/rotary-filler-zoom.jpg)
 
 
 
@@ -298,9 +298,9 @@ Moving from manual operations, through semi-automatic operations to fully automa
 
 
 
-## [HENRY S BREWINGTON  BOTTLE CAPPING MACHINE](https://patents.google.com/patent/US771413A/en)(18)
-![ HENRY S BREWINGTON](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/US771413-drawings-page-1(1).png)(19)
-* [INVENTOR :HENRY S BREWINGTON](https://patents.google.com/?inventor=Henry+S+Brewington)(19)
+## [HENRY S BREWINGTON  BOTTLE CAPPING MACHINE](https://patents.google.com/patent/US771413A/en)(16)
+![ HENRY S BREWINGTON](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/US771413-drawings-page-1(1).png)
+* [INVENTOR :HENRY S BREWINGTON](https://patents.google.com/?inventor=Henry+S+Brewington)(17)
 
 * Worldwide applications
 1903  US
@@ -317,16 +317,75 @@ Moving from manual operations, through semi-automatic operations to fully automa
 * Anticipated expiration
 2019-08-25
 * Application status is Expired - Lifetime
-   THIS WAS OLDEST MACHINE.
+   * THIS WAS OLDEST MACHINE.
 THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HUMAN WORK. 
 
 
 ## BIBLIOGRAPHY:
-[(1)https://en.wikipedia.org/wiki/Screw_cap](https://en.wikipedia.org/wiki/Screw_cap)
+* [(1)https://en.wikipedia.org/wiki/Screw_cap](https://en.wikipedia.org/wiki/Screw_cap)
+* [(2)https://en.wikipedia.org/wiki/Bottle_cap](https://en.wikipedia.org/wiki/Bottle_cap)
+* [(3)https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
+* [(4)https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
+* [(5)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
+* [(6)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg?raw=true](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg?raw=true)
+* [(7)https://www.youtube.com/watch?v=0qy7PR8xrPQ](https://www.youtube.com/watch?v=0qy7PR8xrPQ)
+
+* [(8)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
+* [(9)https://www.youtube.com/watch?v=AzCgEb_xHNA](https://www.youtube.com/watch?v=AzCgEb_xHNA)
+* [(10)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
+* [(11)https://www.youtube.com/watch?v=AzCgEb_xHNA](https://www.youtube.com/watch?v=AzCgEb_xHNA)
+* [(12)https://en.wikipedia.org/wiki/Programmable_logic_controller](https://en.wikipedia.org/wiki/Programmable_logic_controller)
+* [(13)https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/))
+* [(14)https://www.youtube.com/watch?v=xaCPP0zj8jg](https://www.youtube.com/watch?v=xaCPP0zj8jg)
+* [(15)http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
+* [(16)https://patents.google.com/patent/US771413A/en](https://patents.google.com/patent/US771413A/en)
+* [(17)https://patents.google.com/patent/US771413A/en](https://patents.google.com/patent/US771413A/en)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # MY PROJECT INSTUMENTS
-
 
 |SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|
 |--|--|--|--|--|
