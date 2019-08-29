@@ -24,7 +24,7 @@
 
 
 ### **BOTTLE CAPPING MACHINES ARE BROADLY CLASSIFIED INTO THREE GROUPS .THEY ARE** :-
-
+these models have been taken from various DIY projects seen from different websites.
 
 
  
