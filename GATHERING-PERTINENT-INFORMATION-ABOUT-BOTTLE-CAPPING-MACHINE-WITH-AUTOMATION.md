@@ -6,12 +6,12 @@
 [UNNATI MADAM](https://github.com/unnatikoppikar)
 
 ### MEMBERS
-| SL.NO | NAME | CONTACT |
-|--| --|--|
-|1| [SIDDHANTH](https://github.com/01FE19BME062) | 7353870383|
-|2| [ABHISHEK](https://github.com/abhishekarakeri) | 9482817295 |
-|3| [PRATEEK](https://github.com/pratiknyaliwal)| 7022071968 |
-|4| [VISHAL](https://github.com/Vishal-01) | 9483476430 |
+| SL.NO | NAME|USN | CONTACT |
+|--| --|--|--|
+|1| [SIDDHANTH MURAGUNDI](https://github.com/01FE19BME062)|01FE19BME062 | 7353870383|
+|2| [ABHISHEK ARAKERI](https://github.com/abhishekarakeri) |01FE19BME064 |9482817295 |
+|3| [PRATEEK N YALIVAL](https://github.com/pratiknyaliwal)|01FE19BCV079| 7022071968 |
+|4| [VISHAL R SABOJI](https://github.com/Vishal-01) |01FE19BME072| 9483476430 |
 
 
 
