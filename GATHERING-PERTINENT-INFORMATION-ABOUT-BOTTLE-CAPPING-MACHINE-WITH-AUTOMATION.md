@@ -104,7 +104,7 @@ Handheld bottle capping equipment can also be used to increase the consistency o
 
 
 
-[VEDIO OF WORKING OF MANUAL BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=0qy7PR8xrPQ)(7)
+[VIDEO OF WORKING OF MANUAL BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=0qy7PR8xrPQ)(7)
 
 
 
@@ -146,7 +146,7 @@ Even though caps are hand-placed, semi-automatic capping machines will still off
 
 
 
-[ VEDIO WORKING OF SEMI AUTOMATIC BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=AzCgEb_xHNA)(9)
+[ VIDEO WORKING OF SEMI AUTOMATIC BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=AzCgEb_xHNA)(9)
 
 
 
@@ -171,7 +171,7 @@ Automatic bottle capping equipment normally offers the most consistency in the c
 
 
 
-[VEDIO OF FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=JdXzMI1PXcs)(11)
+[VIDEO OF FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=JdXzMI1PXcs)(11)
 
 
 
@@ -213,7 +213,7 @@ Moving from manual operations, through semi-automatic operations to fully automa
 
 
 
-[VEDIO OF PLC PROGRAMMED FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=xaCPP0zj8jg)(14)
+[VIDEO OF PLC PROGRAMMED FULLY AUTOMATED BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=xaCPP0zj8jg)(14)
 
 
 
