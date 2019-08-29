@@ -279,26 +279,28 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 
 
 ## BIBLIOGRAPHY:
-* [(1),(13),(14)  https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
+* [(1),(13)  https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
 * [(2)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/MBC.jpg)
 * [(3)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg)
+ [(4)https://www.youtube.com/watch?v=0qy7PR8xrPQ](https://www.youtube.com/watch?v=0qy7PR8xrPQ)
 * [(5)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/SBC.jpg)
+* [(6)https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png)
+* [(7)https://www.youtube.com/watch?v=AzCgEb_xHNA](https://www.youtube.com/watch?v=AzCgEb_xHNA)
+
+* [(8)https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)
+
+
+
+
+
 * [(15),(16) http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
 [(19)https://patents.google.com/?inventor=Henry+S+Brewington](https://patents.google.com/?inventor=Henry+S+Brewington)
 * [(18)https://patents.google.com/patent/US771413A/en](https://patents.google.com/patent/US771413A/en)
 * [(17)http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
 * [(13)https://www.youtube.com/watch?v=xaCPP0zj8jg](https://www.youtube.com/watch?v=xaCPP0zj8jg)
-* [(11)https://www.youtube.com/watch?v=PLYosK87D8E](https://www.youtube.com/watch?v=PLYosK87D8E)
+*
+
 * [(10)https://en.wikipedia.org/wiki/Programmable_logic_controller](https://en.wikipedia.org/wiki/Programmable_logic_controller)
-* [(9)https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)
-* [(7)https://www.youtube.com/watch?v=AzCgEb_xHNA](https://www.youtube.com/watch?v=AzCgEb_xHNA)
-* [(4)https://www.youtube.com/watch?v=0qy7PR8xrPQ](https://www.youtube.com/watch?v=0qy7PR8xrPQ)
-* [(12)https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png)
-* [(6)https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png](https://www.sanfoundry.com/wp-content/uploads/2016/09/plc-program-perform-bottles-capping-rotating-mechanism-01@2x.png)
-
-
-
-
 
 
 
