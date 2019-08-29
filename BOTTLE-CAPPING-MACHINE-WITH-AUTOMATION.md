@@ -82,7 +82,7 @@ these models have been taken from various DIY projects seen from different websi
 
 
 
-![SEMI AUTOMATED BOTTLE CAPPER](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/K.jpg)
+![SEMI AUTOMATED BOTTLE CAPPER](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/K.jpg)(6)
 
 
 
@@ -135,9 +135,8 @@ these models have been taken from various DIY projects seen from different websi
 
 ##### " ONE OF THE EXISTING SOLUTION FOR AUTOMATIC BOTTLE CAPPING IS BY USING [PLC](https://en.wikipedia.org/wiki/Programmable_logic_controller)(10)  PROGRMMED BOTTLE CAPPING MACHINE"
 
-[PLC LANGUAGE TUTORIAL](https://www.youtube.com/watch?v=PLYosK87D8E)(11)
 
-###### PLC Program to Perform Bottle’s Capping with Rotating Mechanism (5![PLC PROGRAMMED BOTTLE CAPPING MACHINE]
+
 
 This is a PLC Program to Perform Bottle’s Capping with Rotating Mechanism.
 
@@ -232,34 +231,15 @@ This machine has a conveyor belt to place bottles which takes bottle to the rota
 
 *  PLC controlled machine with electronically variable speed control
 * Control panel in front of machine with display for error readings and fault analysis
-* Modem linked to PLC for remote access via Telephone line for technical analysis
-* Rigid stainless steel welded base with NO bearings exposed
-* No mild steel cladding
-* “Easy-to-access” grease manifold distribute grease to all rotating parts underneath machine
-* One jacking handle for all jacking sections
-* Filling bowl jack with ACME thread for better life span
 * Capping head and cap unscrambler jack simultaneously from one jacking point
 * Filling bowl with knuckled radius for hygienic purposes
-* Pneumatic product level control in tank
-* Low viscosity level filling
-* High viscosity level filling. (SA Patent)
 * Rotary Filling & Capping machine
-* “Anti-splash” valve attachment to prevent spillage. (SA Patent)
 * “Pick & Place” or “On the fly” capping available
-* Motorized capping. (Optional)
-* Horizontal or vertical cap unscrambler
-* Vertical capping head with stainless steel welded chute. (SA Patent)
+* Motorized capping. 
 * Low level cap sensor, stops machine to reduce losses
-* Spring loaded capping chucks with magnetic clutch, running on stainless steel bearings, with no wearing parts
 * Rapid release star wheel attachment. (SA Patent)
-* Change parts and outer guide secured with quick-change mechanism. (SA Patent)
-* Automatic, three directional CIP system to speed up cleaning process, and improve hygiene. (International Patent Pending)
-* Full safety guarding, with safety switches on doors and panels to shut down machine if opened while running. (Optional)
-Different machine options:
- *  Base handling machine for HDPE bottles with change parts
- *  Base handling machine for PET bottles with change parts
- *  Neck handling machine for PET bottles
 
+ 
 
 
 
