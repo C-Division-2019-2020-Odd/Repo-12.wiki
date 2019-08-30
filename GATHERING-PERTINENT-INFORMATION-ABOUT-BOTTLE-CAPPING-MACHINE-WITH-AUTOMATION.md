@@ -406,16 +406,15 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 
 
 ## SOME OF THE DIYS WE ARE GONE THROUGH ARE THE FOLLOWING:
-* [RED NECK BOTTLE CAPPER](https://www.youtube.com/watch?v=erXKHZlvSzU)
-* [PLC STUDENT PROJECT](https://www.youtube.com/watch?v=erXKHZlvSzU)
-* [SETTING UP HAND HELD BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=wTTFA7oV4qs)
-* [6 BEST BOTTLE CAPPERS](https://www.youtube.com/watch?v=wTTFA7oV4qs)
-* [SERVO SYSTEM BOTLE CAPPING MACHINE](https://www.youtube.com/watch?v=I8K45oVpwvg)
-* [AUTOMATIC CAPPING MACINE WITH CAP FEEDER](https://www.youtube.com/watch?v=SdMiW46HSsU)
-* ELECTRONIC PROJECT FOR DUMMIES BY EARL BOYSEN AND NANCY MUIR,  ( 1 edition (21 May 2007)), PG NO 147-149 
-* ELECTRICAL PROJECTS FOR BEGINNERS BY NIKHIL SHUKLA,(3RD EDITION(2018)), PG NO 214
-* [(5)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
- 
+* [RED NECK BOTTLE CAPPER](https://www.youtube.com/watch?v=erXKHZlvSzU)(18)
+* [PLC STUDENT PROJECT](https://www.youtube.com/watch?v=erXKHZlvSzU)(19)
+* [SETTING UP HAND HELD BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=wTTFA7oV4qs)(20)
+* [6 BEST BOTTLE CAPPERS](https://www.youtube.com/watch?v=wTTFA7oV4qs){21]
+* [SERVO SYSTEM BOTLE CAPPING MACHINE](https://www.youtube.com/watch?v=I8K45oVpwvg)(22)
+* [AUTOMATIC CAPPING MACINE WITH CAP FEEDER](https://www.youtube.com/watch?v=SdMiW46HSsU)(23)
+* [(5)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)(24)
+ * ELECTRONIC PROJECT FOR DUMMIES BY EARL BOYSEN AND NANCY MUIR,  ( 1 edition (21 May 2007)), PG NO 147-149 (25)
+* ELECTRICAL PROJECTS FOR BEGINNERS BY NIKHIL SHUKLA,(3RD EDITION(2018)), PG NO 214 (26)
 
 # MY PROJECT INSTUMENTS
 
