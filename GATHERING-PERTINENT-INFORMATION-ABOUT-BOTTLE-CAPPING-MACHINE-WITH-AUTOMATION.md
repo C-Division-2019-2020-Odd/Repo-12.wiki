@@ -321,6 +321,48 @@ Moving from manual operations, through semi-automatic operations to fully automa
 THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HUMAN WORK. 
 
 
+
+
+
+
+
+
+
+
+
+## SOME OF THE DIYS WE ARE GONE THROUGH ARE THE FOLLOWING:
+* [https://www.youtube.com/watch?v=wTTFA7oV4qs](https://www.youtube.com/watch?v=wTTFA7oV4qs)
+* [https://www.youtube.com/watch?v=_vfS41umDEY](https://www.youtube.com/watch?v=_vfS41umDEY)
+* https://www.youtube.com/watch?v=erXKHZlvSzU
+* [https://www.youtube.com/watch?v=ih8Drq6Eqdc](https://www.youtube.com/watch?v=ih8Drq6Eqdc)
+* [(15)http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## BIBLIOGRAPHY:
 * [(1)https://en.wikipedia.org/wiki/Screw_cap](https://en.wikipedia.org/wiki/Screw_cap)
 * [(2)https://en.wikipedia.org/wiki/Bottle_cap](https://en.wikipedia.org/wiki/Bottle_cap)
