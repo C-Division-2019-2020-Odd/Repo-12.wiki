@@ -19,9 +19,53 @@
 * sanfoundry.com
 * Wikipedia
 * liquidpackagingsolution.com  
- (4)
-
+ * 	instructables.com
+* 	mechatronics.com 
+* 	engineersgarage.com
+* 	forums.adafruit.com 
+* 	forum.arduino.cc
+* ELECTRONIC PROJECT FOR DUMMIES BY EARL BOYSEN AND NANCY MUIR,  ( 1 edition (21 May 2007)), PG NO 147-149 
+* ELECTRICAL PROJECTS FOR BEGINNERS BY NIKHIL SHUKLA,(3RD EDITION(2018)), PG NO 214
 ## ****EXISTING BOTTLE CAPPING MACHINES****:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Choosing capping machinery
 Choosing capping machinery includes an assessment of technical capabilities, labor requirements, worker safety, maintainability, serviceability, reliability, ability to integrate into the packaging line, capital cost, floorspace, flexibility (change-over, materials, multiple products, etc.), energy requirements, quality of outgoing packages, qualifications (for food, pharmaceuticals, etc.), throughput, efficiency, productivity, ergonomics, return on investment, etc.
 
@@ -331,21 +375,31 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 
 
 ## SOME OF THE DIYS WE ARE GONE THROUGH ARE THE FOLLOWING:
-* [https://www.youtube.com/watch?v=wTTFA7oV4qs](https://www.youtube.com/watch?v=wTTFA7oV4qs)
-* [https://www.youtube.com/watch?v=_vfS41umDEY](https://www.youtube.com/watch?v=_vfS41umDEY)
-* https://www.youtube.com/watch?v=erXKHZlvSzU
-* [https://www.youtube.com/watch?v=ih8Drq6Eqdc](https://www.youtube.com/watch?v=ih8Drq6Eqdc)
-* [(15)http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
+* [RED NECK BOTTLE CAPPER](https://www.youtube.com/watch?v=erXKHZlvSzU)
+* [PLC STUDENT PROJECT](https://www.youtube.com/watch?v=erXKHZlvSzU)
+* [SETTING UP HAND HELD BOTTLE CAPPING MACHINE](https://www.youtube.com/watch?v=wTTFA7oV4qs)
+* [6 BEST BOTTLE CAPPERS](https://www.youtube.com/watch?v=wTTFA7oV4qs)
+* [SERVO SYSTEM BOTLE CAPPING MACHINE](https://www.youtube.com/watch?v=I8K45oVpwvg)
+* [AUTOMATIC CAPPING MACINE WITH CAP FEEDER](https://www.youtube.com/watch?v=SdMiW46HSsU)
+* ELECTRONIC PROJECT FOR DUMMIES BY EARL BOYSEN AND NANCY MUIR,  ( 1 edition (21 May 2007)), PG NO 147-149 
+* ELECTRICAL PROJECTS FOR BEGINNERS BY NIKHIL SHUKLA,(3RD EDITION(2018)), PG NO 214
 
+* patents.google.com
+* sanfoundry.com
+* Wikipedia
+* liquidpackagingsolution.com  
 
+# MY PROJECT INSTUMENTS
 
-
-
-
-
-
-
-
+|SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|
+|--|--|--|--|--|
+|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|
+|2|DC MOTORS(3)|ELECTRIC| ELECTROMAGNETIC INDUCTION|https://en.wikipedia.org/wiki/Electromagnetic_induction|
+|3|ROBOT WHEELS |MECHANICAL|ROLLING MOTION|[https://en.wikipedia.org/wiki/Rolling](https://en.wikipedia.org/wiki/Rolling)
+|4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|
+|5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|
+|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|
+|7|SERVO MACHINES|PWM|MECHANIC/ELECTRIC|https://en.wikipedia.org/wiki/Servomotor|
 
 
 
@@ -427,15 +481,5 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 
 
 
-# MY PROJECT INSTUMENTS
-
-|SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|
-|--|--|--|--|--|
-|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|
-|2|DC MOTORS(3)|ELECTRIC| ELECTROMAGNETIC INDUCTION|https://en.wikipedia.org/wiki/Electromagnetic_induction|
-|3|ROBOT WHEELS |MECHANICAL|ROLLING MOTION|[https://en.wikipedia.org/wiki/Rolling](https://en.wikipedia.org/wiki/Rolling)
-|4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|
-|5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|
-|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|
 
 # COST REQUIRED FOR THIS PROJECT : ABOUT 4500 RUPEES
