@@ -383,25 +383,22 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 * [AUTOMATIC CAPPING MACINE WITH CAP FEEDER](https://www.youtube.com/watch?v=SdMiW46HSsU)
 * ELECTRONIC PROJECT FOR DUMMIES BY EARL BOYSEN AND NANCY MUIR,  ( 1 edition (21 May 2007)), PG NO 147-149 
 * ELECTRICAL PROJECTS FOR BEGINNERS BY NIKHIL SHUKLA,(3RD EDITION(2018)), PG NO 214
-
-* patents.google.com
-* sanfoundry.com
-* Wikipedia
-* liquidpackagingsolution.com  
+* [(5)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
+ 
 
 # MY PROJECT INSTUMENTS
 
-|SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|
-|--|--|--|--|--|
-|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|
-|2|DC MOTORS(3)|ELECTRIC| ELECTROMAGNETIC INDUCTION|https://en.wikipedia.org/wiki/Electromagnetic_induction|
-|3|ROBOT WHEELS |MECHANICAL|ROLLING MOTION|[https://en.wikipedia.org/wiki/Rolling](https://en.wikipedia.org/wiki/Rolling)
-|4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|
-|5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|
-|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|
-|7|SERVO MACHINES|PWM|MECHANIC/ELECTRIC|https://en.wikipedia.org/wiki/Servomotor|
+|SL.NO|COMPONENTS USED|CATEGORY|MECHANISM / WORKING PRINCIPLE|LINKS|QUANTITY| COST|
+|--|--|--|--|--|--|--|
+|1|CONVEYER BELT|MECHANICAL|ROLLING MOTION AND NEWTONS THIRD LAW|[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|1|500|
+|2|DC MOTORS(3)|ELECTRIC| ELECTROMAGNETIC INDUCTION|https://en.wikipedia.org/wiki/Electromagnetic_induction|4|240|
+|3|ROBOT WHEELS |MECHANICAL|ROLLING MOTION|[https://en.wikipedia.org/wiki/Rolling](https://en.wikipedia.org/wiki/Rolling)|2|500|
+|4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|1|500|
+|5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|1|850|
+|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|1|250|
+|7|SERVO MACHINES|PWM|MECHANIC/ELECTRIC|https://en.wikipedia.org/wiki/Servomotor|2|250|
 
-
+## TOTAL COST IS ABOUT 3500 RUPEES
 
 
 
@@ -482,4 +479,3 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 
 
 
-# COST REQUIRED FOR THIS PROJECT : ABOUT 4500 RUPEES
