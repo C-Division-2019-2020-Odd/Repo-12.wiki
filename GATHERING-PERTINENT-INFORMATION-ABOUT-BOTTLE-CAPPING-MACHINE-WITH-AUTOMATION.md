@@ -9,10 +9,17 @@
 
 ## SOURCES SEARCHED:
 
-
-
-
-
+* 	instructables.com
+* 	mechatronics.com 
+* 	engineersgarage.com
+* 	forums.adafruit.com 
+* 	forum.arduino.cc
+* YouTube
+* patents.google.com
+* sanfoundry.com
+* Wikipedia
+* liquidpackagingsolution.com  
+*
 ## Choosing capping machinery
 Choosing capping machinery includes an assessment of technical capabilities, labor requirements, worker safety, maintainability, serviceability, reliability, ability to integrate into the packaging line, capital cost, floorspace, flexibility (change-over, materials, multiple products, etc.), energy requirements, quality of outgoing packages, qualifications (for food, pharmaceuticals, etc.), throughput, efficiency, productivity, ergonomics, return on investment, etc.
 
@@ -55,9 +62,7 @@ A screw closure is a mechanical device which is screwed on and off of a "finish"
 
 [AUTOMATED BOTTLE CAPPING MACHINE](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiR8rOV253kAhVVjOYKHczXAz8QMwhDKAMwAw&url=https%3A%2F%2Fwww.sanfoundry.com%2Fplc-program-perform-bottles-capping-rotating-mechanism%2F&psig=AOvVaw0wNghOSPgfZa57NqTEUgiw&ust=1566811863282771&ictx=3&uact=3) (4)
 
-***WE HAVE GONE THROUGH DIY PROJECTS FROM DIFFERENT SITES AND CAME WITH CONCLUSIONS WHICH ARE THE FOLLOWING INFORMATION ABOUT BOTTLE CAPPING GIVEN BELOW***
-
-
+## ****EXISTING BOTTLE CAPPING MACHINES****:
 ### **BOTTLE CAPPING MACHINES ARE BROADLY CLASSIFIED INTO THREE GROUPS .THEY ARE** :-
 
 
