@@ -396,7 +396,7 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 |3|ROBOT WHEELS |MECHANICAL|ROLLING MOTION|[https://en.wikipedia.org/wiki/Rolling](https://en.wikipedia.org/wiki/Rolling)|2|500|
 |4|STAND WITH BOTTLE CAPPER|MECHANICAL/ELECRICAL/ELECTRONIC|CIRCULAR MOTION WITH UP AND DOWN MOTION|https://www.youtube.com/watch?v=JdXzMI1PXcs|1|500|
 |5|PLC PROGRAMMED CHP AND LAPTOP CONTROL OR AUDINO BOARD WITH LAPTOP|ELECTRONIC|PROGRAMMING TO CONRTOL MACHINE|[https://www.youtube.com/watch?v=JdXzMI1PXcs](https://www.youtube.com/watch?v=JdXzMI1PXcs)|1|850|
-|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]([https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|)|1|250|
+|6|CIRCULAR DISC WITH KNOTCH FOR BOTTLE|MECHANICAL|HOLDING BOTTLE|[[https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)|]|1|250|
 |7|SERVO MACHINES|PWM|MECHANIC/ELECTRIC|https://en.wikipedia.org/wiki/Servomotor|2|250|
 
 ## TOTAL COST IS ABOUT 3500 RUPEES
