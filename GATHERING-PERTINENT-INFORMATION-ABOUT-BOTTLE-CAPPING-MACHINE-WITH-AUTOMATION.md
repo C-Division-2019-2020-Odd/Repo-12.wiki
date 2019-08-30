@@ -108,6 +108,36 @@ A screw closure is a mechanical device which is screwed on and off of a "finish"
 
 [AUTOMATED BOTTLE CAPPING MACHINE](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiR8rOV253kAhVVjOYKHczXAz8QMwhDKAMwAw&url=https%3A%2F%2Fwww.sanfoundry.com%2Fplc-program-perform-bottles-capping-rotating-mechanism%2F&psig=AOvVaw0wNghOSPgfZa57NqTEUgiw&ust=1566811863282771&ictx=3&uact=3)(3)
 
+
+![https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/COCOCOLA.jfif](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/COCOCOLA.jfif)(4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### **BOTTLE CAPPING MACHINES ARE BROADLY CLASSIFIED INTO THREE GROUPS .THEY ARE** :-
 
 
@@ -419,7 +449,7 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 * [(1)https://en.wikipedia.org/wiki/Screw_cap](https://en.wikipedia.org/wiki/Screw_cap)
 * [(2)https://en.wikipedia.org/wiki/Bottle_cap](https://en.wikipedia.org/wiki/Bottle_cap)
 * [(3)https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
-* [(4)https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/](https://www.sanfoundry.com/plc-program-perform-bottles-capping-rotating-mechanism/)
+*[(4)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/COCOCOLA.jfif](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/COCOCOLA.jfif)
 * [(5)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
 * [(6)https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg?raw=true](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/download.jpg?raw=true)
 * [(7)https://www.youtube.com/watch?v=0qy7PR8xrPQ](https://www.youtube.com/watch?v=0qy7PR8xrPQ)
@@ -434,16 +464,18 @@ THIS WAS COMPLETELY MECHANIC IN NATURE. BUT WAS ABLE TO CAP BOTTLES WITH LESS HU
 * [(15)http://www.huntersbarpackaging.com/rotary-filler.aspx](http://www.huntersbarpackaging.com/rotary-filler.aspx)
 * [(16)https://patents.google.com/patent/US771413A/en](https://patents.google.com/patent/US771413A/en)
 * [(17)https://patents.google.com/patent/US771413A/en](https://patents.google.com/patent/US771413A/en)
+* [(18)https://www.youtube.com/watch?v=erXKHZlvSzU](https://www.youtube.com/watch?v=erXKHZlvSzU)
+* [(19)https://www.youtube.com/watch?v=erXKHZlvSzU](https://www.youtube.com/watch?v=erXKHZlvSzU)
+* [(20)https://www.youtube.com/watch?v=wTTFA7oV4qs](https://www.youtube.com/watch?v=wTTFA7oV4qs)
+* [(21)https://www.youtube.com/watch?v=wTTFA7oV4qs](https://www.youtube.com/watch?v=wTTFA7oV4qs)
 
+* [(22)https://www.youtube.com/watch?v=I8K45oVpwvg](https://www.youtube.com/watch?v=I8K45oVpwvg)
 
+* [(23)https://www.youtube.com/watch?v=SdMiW46HSsU](https://www.youtube.com/watch?v=SdMiW46HSsU)
+* [(24)https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency](https://www.liquidpackagingsolution.com/news/bottle-capping-equipment---the-key-to-consistency)
 
-
-
-
-
-
-
-
+* (25)ELECTRONIC PROJECT FOR DUMMIES BY EARL BOYSEN AND NANCY MUIR, ( 1 edition (21 May 2007)), PG NO 147-149
+* (26)ELECTRICAL PROJECTS FOR BEGINNERS BY NIKHIL SHUKLA,(3RD EDITION(2018)), PG NO 214
 
 
 
