@@ -101,12 +101,13 @@ A screw closure is a mechanical device which is screwed on and off of a "finish"
 
 
 
-![AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/BM.jpg)(3)
+![AUTOMATED BOTTLE CAPPING MACHINE](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/BM.jpg)
 
 
 
 
-[AUTOMATED BOTTLE CAPPING MACHINE](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiR8rOV253kAhVVjOYKHczXAz8QMwhDKAMwAw&url=https%3A%2F%2Fwww.sanfoundry.com%2Fplc-program-perform-bottles-capping-rotating-mechanism%2F&psig=AOvVaw0wNghOSPgfZa57NqTEUgiw&ust=1566811863282771&ictx=3&uact=3)
+[AUTOMATED BOTTLE CAPPING MACHINE](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiR8rOV253kAhVVjOYKHczXAz8QMwhDKAMwAw&url=https%3A%2F%2Fwww.sanfoundry.com%2Fplc-program-perform-bottles-capping-rotating-mechanism%2F&psig=AOvVaw0wNghOSPgfZa57NqTEUgiw&ust=1566811863282771&ictx=3&uact=3)(3)
+
 ### **BOTTLE CAPPING MACHINES ARE BROADLY CLASSIFIED INTO THREE GROUPS .THEY ARE** :-
 
 
@@ -173,7 +174,7 @@ Even though caps are hand-placed, semi-automatic capping machines will still off
 
 
 
-![SEMI AUTOMATED BOTTLE CAPPER](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/K.jpg)(9)
+![SEMI AUTOMATED BOTTLE CAPPER](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/K.jpg)
 
 
 
