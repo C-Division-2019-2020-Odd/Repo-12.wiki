@@ -10,7 +10,8 @@ DESIGN A BOTTLE CAPPING MACHINE WHICH SHOULD BE AUTOMATIC, SHOULD BE EFFICIENT, 
 |INSTRUCTIONS||
 
 # BLACK BOX MODEL:
-![https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190911_212532.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190911_212532.jpg)
+![https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190912_230924.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190912_230924.jpg)
+
 
 
 
@@ -36,7 +37,7 @@ DESIGN A BOTTLE CAPPING MACHINE WHICH SHOULD BE AUTOMATIC, SHOULD BE EFFICIENT, 
 
 # FUNCTIONAL TREE:
 
-![https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190911_212423.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190911_212423.jpg)
+![https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190912_230837.jpg](https://github.com/C-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20190912_230837.jpg)
 
 
 
