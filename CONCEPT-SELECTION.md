@@ -23,5 +23,8 @@
 |CONCEPT DESIGN|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|--|
 |Idea 1|
-||user friendly|0||
-
+||Safety|||
+||Portability|||
+||Use of standard|||
+||Ease to use|||
+||Cost|||
