@@ -19,3 +19,9 @@
 |- Score|0|0|0|0|
 |TOTAL|0|0|0|0|
 
+## JUSTIFICATIONS:
+|CONCEPT DESIGN|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|--|--|--|--|
+|Idea 1|
+||user friendly|0||
+
