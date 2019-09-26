@@ -1,3 +1,10 @@
+## Objectives
+1.Safety
+2.Portability
+3.Use of standard parts
+4.Easy to use
+5.Cost
+
 ## **Weights Assigned To Prioritized Objective:**
 |Objectives|Weightage|
 |--|--|
