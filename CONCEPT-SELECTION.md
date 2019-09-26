@@ -1,5 +1,5 @@
 ## **Weights Assigned To Prioritized Objective:**
-|### Objectives|### Weightage|
+|Objectives|Weightage|
 |--|--|
 |Safety|0|
 |Portability|0|
