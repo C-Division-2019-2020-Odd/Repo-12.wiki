@@ -6,3 +6,13 @@
 |Use of standard parts|0|
 |Ease to use|0|
 |Cost|0|
+
+## PUGH CHART
+|Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|--|--|--|--|--|
+|Safety|0|0|0|0|
+|Portability|0|0|0|0|
+|Use of standard parts|0|0|0|0|
+|Ease to use|0|0|0|0|
+|Cost|0|0|0|0|
+
