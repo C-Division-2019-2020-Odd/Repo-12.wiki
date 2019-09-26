@@ -15,4 +15,7 @@
 |Use of standard parts|0|0|0|0|
 |Ease to use|0|0|0|0|
 |Cost|0|0|0|0|
+|+ Score|0|0|0|0|
+|- Score|0|0|0|0|
+|TOTAL|0|0|0|0|
 
