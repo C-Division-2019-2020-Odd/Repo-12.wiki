@@ -46,12 +46,12 @@ Selected motors with their RPM,voltage requirement and current consumption:
 |3|||||
 |4|||||
 
-JUSTIFICATION:
+### JUSTIFICATION:
 1.Mass of bottle
 2.Mass of bottle cap
 3.Mass of Acrylic sheet
 
-TOTAL MASS:
+### TOTAL MASS:
 1.Mass of bottle
 2.Mass of bottle cap
 3.Mass of Acrylic sheet
