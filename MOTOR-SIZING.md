@@ -30,6 +30,10 @@ In our case FOS = 1.5`
 
 MOTOR SIZING
 Number of motors used in bottle capping machine:
+
 |Sl.no|Number of motors used|Placement of motors|Type of motor required|
 |--|--|--|--|
-|--|--|--|--|
+|1||||
+|2||||
+|3||||
+|4||||
