@@ -26,7 +26,7 @@ T(load) = ( m D ) / 2
 Total Torque with FOS :
 T(total) = T(load) * FOS
 
-In our case FOS = 1.5`
+# In our case FOS = 1.5`
 
 MOTOR SIZING
 Number of motors used in bottle capping machine:
