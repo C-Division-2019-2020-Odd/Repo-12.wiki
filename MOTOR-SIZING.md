@@ -41,10 +41,10 @@ Selected motors with their RPM,voltage requirement and current consumption:
 
 |Sl.no|Selected motor type|RPM|Current consumption|Voltage requirement|
 |--|--|--|--|--|
-|1|||||
-|2|||||
-|3|||||
-|4|||||
+|1|DC motor||||
+|2|DC motor||||
+|3|DC motor||||
+|4|DC motor||||
 
 ### JUSTIFICATION:
 
