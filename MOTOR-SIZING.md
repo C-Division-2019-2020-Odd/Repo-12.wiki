@@ -30,12 +30,12 @@ In our case FOS = 1.5`
 # MOTOR SIZING
 ### Number of motors used in bottle capping machine:
 
-|Sl.no|Number of motors used|Placement of motors|Type of motor required|
-|--|--|--|--|
-|1||||
-|2||||
-|3||||
-|4||||
+|Sl.no|Placement of motors|Type of motor required|
+|--|--|--|
+|1|Bottle capper|DC MOTOR|
+|2|Cap placer|DC MOTOR|
+|3||DC MOTOR|
+
 
 Selected motors with their RPM,voltage requirement and current consumption:
 
@@ -47,6 +47,7 @@ Selected motors with their RPM,voltage requirement and current consumption:
 |4|||||
 
 ### JUSTIFICATION:
+
 1.Mass of a Bisleri water bottle=980gm=0.98kg.
 2.Mass of a single bottle cap=2.18gm=0.00218kg.
 3.Mass of Acrylic sheet=0.486kg/sqft=14.813kg/sqcm.
