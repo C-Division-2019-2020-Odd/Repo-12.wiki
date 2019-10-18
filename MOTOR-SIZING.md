@@ -49,7 +49,9 @@ Selected motors with their RPM,voltage requirement and current consumption:
 ### JUSTIFICATION:
 
 1.Mass of a Bisleri water bottle=980gm=0.98kg
+
 2.Mass of a single bottle cap=2.18gm=0.00218kg
+
 3.Mass of Acrylic sheet=0.486kg/sqft=14.813kg/sqcm
 
 So, Load torque required by a wheel(kg-cm)= total mass(M)*Radius ofcylindrical holder.
