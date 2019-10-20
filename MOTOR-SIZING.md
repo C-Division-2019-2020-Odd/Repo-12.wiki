@@ -34,7 +34,7 @@ In our case FOS = 1.5`
 |--|--|--|
 |1|Bottle capper|DC MOTOR|
 |2|Cap placer|DC MOTOR|
-|3||DC MOTOR|
+|3|CAPPER MOVEMENT|DC MOTOR|
 
 
 Selected motors with their RPM,voltage requirement and current consumption:
@@ -48,18 +48,19 @@ Selected motors with their RPM,voltage requirement and current consumption:
 
 ### JUSTIFICATION:
 
-1.Mass of a Bisleri water bottle=980gm=0.98kg
+1.Mass of a 500 ML PEPSI water bottle=
 
-2.Mass of a single bottle cap=2.18gm=0.00218kg
+2.Mass of a single bottle cap=
 
-3.Mass of Acrylic sheet=0.486kg/sqft=14.813kg/sqcm
+3.Mass of Acrylic sheet=
 
-So, Load torque required by a wheel(kg-cm)= total mass(M)*Radius ofcylindrical holder.
+TORQUE OF CAPPER DC MOTOR
 
 ### TOTAL MASS:
 1.Mass of bottle
 2.Mass of bottle cap
 3.Mass of Acrylic sheet
+4.MASS OF CAP PUSHER
 
-Torque(T)=Total mass*12
+Torque(T)=
 therefore,load torque=
